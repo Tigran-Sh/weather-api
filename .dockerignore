@@ -1,0 +1,29 @@
+# VCS & editors
+**/.git
+**/.idea
+**/.vscode
+
+# Python
+**/__pycache__
+**/*.pyc
+**/venv
+**/.venv
+
+# Env & secrets
+.env
+.env.example
+
+# Dev tooling / config (not needed at runtime)
+.github
+.flake8
+pytest.ini
+Makefile
+tests/
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore
+
+# Local data
+data/

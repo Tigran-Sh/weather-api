@@ -1,0 +1,27 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Env files (keep .env.example tracked)
+.env
+
+# App data / logs
+data/
+*.sqlite3
+
+# Editors
+.idea/
+.vscode/
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+
+# OS
+.DS_Store
